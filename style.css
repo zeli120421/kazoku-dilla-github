@@ -1,0 +1,523 @@
+
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: #faf7f2;
+    color: #51463d;
+}
+
+/* NAVBAR */
+.navbar {
+    width: 100%;
+    padding: 20px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #fffdf9;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 3px 15px #00000008;
+}
+
+.logo {
+    font-size: 21px;
+    font-weight: bold;
+    color: #a77b60;
+    letter-spacing: 1px;
+}
+
+.navbar ul {
+    display: flex;
+    gap: 30px;
+    list-style: none;
+}
+
+.navbar ul li a {
+    text-decoration: none;
+    color: #65564b;
+    font-size: 14px;
+    transition: .3s;
+}
+
+.navbar ul li a:hover {
+    color: #bd9274;
+}
+
+/* HERO */
+.hero {
+    min-height: 550px;
+    padding: 100px 10%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: linear-gradient(120deg, #f2e8dc, #fdf9f3);
+}
+
+.hero-content {
+    max-width: 650px;
+}
+
+.subtitle {
+    color: #b48a6b;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    margin-bottom: 15px;
+}
+
+.hero h1 {
+    font-family: Georgia, serif;
+    font-size: 58px;
+    color: #725744;
+    margin-bottom: 10px;
+}
+
+.hero h2 {
+    font-size: 27px;
+    color: #a77b60;
+}
+
+.romaji {
+    font-style: italic;
+    color: #9b806c;
+    margin: 15px 0;
+}
+
+.description {
+    line-height: 2;
+    margin-top: 20px;
+    font-size: 16px;
+}
+
+.translation {
+    line-height: 1.8;
+    margin-top: 10px;
+    color: #88786c;
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 30px;
+    padding: 13px 28px;
+    background: #a77b60;
+    color: white;
+    text-decoration: none;
+    border-radius: 30px;
+    transition: .3s;
+}
+
+.btn:hover {
+    background: #805c46;
+    transform: translateY(-3px);
+}
+
+.hero-decoration {
+    width: 230px;
+    height: 230px;
+    border: 2px solid #d6b99e;
+    border-radius: 50%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: #a77b60;
+}
+
+.hero-decoration span {
+    font-size: 75px;
+}
+
+.hero-decoration p {
+    letter-spacing: 5px;
+}
+
+/* SECTION HEADING */
+.section-heading {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.section-heading h2 {
+    font-family: Georgia, serif;
+    font-size: 35px;
+    color: #725744;
+    margin-bottom: 12px;
+}
+
+.section-heading > p:not(.subtitle) {
+    font-size: 20px;
+    color: #a77b60;
+}
+
+.section-heading span {
+    display: block;
+    margin-top: 8px;
+    font-size: 13px;
+    color: #988475;
+}
+
+/* ABOUT */
+.about {
+    padding: 90px 10%;
+}
+
+.about-box {
+    max-width: 850px;
+    margin: auto;
+    background: white;
+    padding: 40px;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 5px 25px #00000008;
+    line-height: 2;
+}
+
+.about-box .jp {
+    font-size: 18px;
+}
+
+.about-box .romaji {
+    margin: 20px 0;
+}
+
+/* FAMILY TREE */
+.family-section {
+    padding: 90px 5%;
+    background: #f4eee6;
+}
+
+.family-tree {
+    max-width: 1250px;
+    margin: auto;
+}
+
+/* CARD ORANG TUA */
+.parents {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    position: relative;
+}
+
+/* CARD ANGGOTA KELUARGA */
+.person-card {
+    width: 250px;
+    padding: 22px 18px;
+    background: #fffdf9;
+    text-align: center;
+    border-radius: 15px;
+    border: 1px solid #eadfd2;
+    box-shadow: 0 5px 20px #0000000a;
+    transition: .3s;
+    position: relative;
+    z-index: 2;
+}
+
+.person-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 10px 25px #00000012;
+}
+
+/* FOTO */
+.photo {
+    width: 135px;
+    height: 135px;
+    margin: 0 auto 15px;
+    border-radius: 50%;
+    overflow: hidden;
+    border: 5px solid #f0e3d5;
+    background: #eee2d5;
+}
+
+.photo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+/* DESKRIPSI */
+.role {
+    display: inline-block;
+    color: #a77b60;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.person-card h3 {
+    font-size: 16px;
+    color: #725744;
+    margin: 10px 0 15px;
+    min-height: 38px;
+}
+
+.person-card .jp {
+    font-size: 14px;
+    line-height: 1.8;
+    margin-bottom: 10px;
+}
+
+.person-card .romaji {
+    font-size: 12px;
+    line-height: 1.7;
+    margin: 10px 0;
+    overflow-wrap: anywhere;
+}
+
+.person-card .indo {
+    font-size: 13px;
+    color: #817267;
+    line-height: 1.8;
+    border-top: 1px solid #eee3d8;
+    padding-top: 12px;
+}
+
+/* GARIS BAGAN */
+
+
+/* =========================
+   BAGAN KELUARGA
+========================= */
+
+.parents {
+    display: flex;
+    justify-content: center;
+    gap: 60px;
+    position: relative;
+}
+
+/* GARIS DARI AYAH DAN IBU */
+.parents .person-card::after {
+    content: "";
+    position: absolute;
+    width: 2px;
+    height: 50px;
+    background: #b48a6b;
+    bottom: -50px;
+    left: 50%;
+}
+
+/* GARIS HORIZONTAL AYAH DAN IBU */
+.parents::after {
+    content: "";
+    position: absolute;
+    width: 310px;
+    height: 2px;
+    background: #b48a6b;
+    bottom: -50px;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+/* AREA GARIS MENUJU ANAK */
+.tree-lines {
+    height: 150px;
+    width: 100%;
+    position: relative;
+}
+
+/* GARIS TENGAH DARI ORANG TUA */
+.vertical-line {
+    position: absolute;
+    width: 2px;
+    height: 0px;
+    background: #b48a6b;
+    top: 0;
+    left: 50%;
+}
+
+/* GARIS HORIZONTAL EMPAT ANAK */
+.horizontal-line {
+    position: absolute;
+    width: 76%;
+    height: 2px;
+    background: #b48a6b;
+    top: 99px;
+    left: 12%;
+}
+
+/* GARIS TENGAH MENUJU ANAK */
+.vertical-down {
+    position: absolute;
+    width: 2px;
+    height: 50px;
+    background: #b48a6b;
+    top: 50px;
+    left: 50%;
+}
+
+/* POSISI EMPAT ANAK */
+.children {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    justify-items: center;
+    position: relative;
+}
+
+/* GARIS KE MASING-MASING ANAK */
+.children .person-card::before {
+    content: "";
+    position: absolute;
+    width: 2px;
+    height: 50px;
+    background: #b48a6b;
+    top: -50px;
+    left: 50%;
+}
+
+
+/* FOOTER */
+footer {
+    padding: 55px 20px;
+    text-align: center;
+    background: #e9ded1;
+    color: #725744;
+    line-height: 2;
+}
+
+footer h2 {
+    font-size: 27px;
+}
+
+footer span {
+    display: block;
+    margin-top: 15px;
+    color: #a77b60;
+}
+
+/* RESPONSIVE TABLET */
+@media (max-width: 900px) {
+    .children {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 35px 20px;
+    }
+
+    .children .person-card {
+        max-width: 280px;
+    }
+
+    .parents .person-card {
+        width: 230px;
+    }
+
+    .hero-decoration {
+        width: 180px;
+        height: 180px;
+    }
+}
+
+/* RESPONSIVE HP */
+@media (max-width: 600px) {
+    .navbar {
+        flex-direction: column;
+        gap: 15px;
+        padding: 18px 10px;
+    }
+
+    .navbar ul {
+        gap: 13px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .navbar ul li a {
+        font-size: 12px;
+    }
+
+    .hero {
+        padding: 75px 7%;
+        text-align: center;
+        flex-direction: column;
+        gap: 40px;
+    }
+
+    .hero h1 {
+        font-size: 39px;
+    }
+
+    .hero-decoration {
+        width: 150px;
+        height: 150px;
+    }
+
+    .hero-decoration span {
+        font-size: 50px;
+    }
+
+    .about {
+        padding: 65px 6%;
+    }
+
+    .about-box {
+        padding: 25px 18px;
+    }
+
+    .family-section {
+        padding: 65px 5%;
+    }
+
+    .section-heading h2 {
+        font-size: 27px;
+    }
+
+    .parents {
+        gap: 12px;
+    }
+
+    .parents .person-card {
+        width: 48%;
+        padding: 15px 9px;
+    }
+
+    .photo {
+        width: 100px;
+        height: 100px;
+    }
+
+    .person-card h3 {
+        font-size: 13px;
+    }
+
+    .person-card .jp {
+        font-size: 12px;
+    }
+
+    .children {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 30px 12px;
+    }
+
+    .children .person-card {
+        padding: 15px 9px;
+    }
+
+    .tree-lines {
+        height: 80px;
+    }
+
+    .vertical-down {
+        height: 40px;
+    }
+
+    .horizontal-line {
+        top: 39px;
+    }
+
+    .vertical-line {
+        height: 40px;
+    }
+
+    .children .person-card::before {
+        top: -25px;
+    }
+}
